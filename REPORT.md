@@ -3,7 +3,7 @@
 ## Lexer & Scanner
 
 **Course:** Formal Languages & Finite Automata  
-**Author:** Bianca-Andreea Tataroi  
+**Author:** Cojan Adrian FAF-243 
 **Inspired by:** Cretu Dumitru, Vasile Drumea, Irina Cojuhari
 
 ---
